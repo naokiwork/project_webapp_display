@@ -48,6 +48,26 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "xmas-card-maker",
+    title: "Animated Christmas Card Maker",
+    description: "Create an animated Christmas card in a few taps and send it over LINE. Recipients tap a sealed envelope, the flap opens, the card slides out, and the message types itself out to an original synthesized tune. Link previews show the recipient's name and the chosen design.",
+    longDescription: "The Animated Christmas Card Maker lets users pick one of four animated SVG scenes (snowy town, fireplace room, starry tree, snowman), write a message, choose an envelope color, and share a link. All card data is encoded into the URL, so nothing is stored on a server. A Cloudflare Worker intercepts card links and rewrites the Open Graph tags with HTMLRewriter, so LINE and social apps show a personalized title and a design-specific preview image. The viewer features a staged envelope-opening animation in CSS, a typewriter message reveal, Canvas snowfall, and background music synthesized live with the Web Audio API. Preview images are generated automatically with headless Chrome.",
+    image: "/xmas-card-maker.png",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES Modules)",
+      "SVG Animation",
+      "Web Audio API",
+      "Canvas API",
+      "Cloudflare Workers",
+      "HTMLRewriter",
+      "Open Graph"
+    ],
+    liveUrl: "https://xmas-card.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
     id: "christmas-tree",
     title: "My Christmas Tree",
     description: "A playful, interactive Christmas web app where you decorate a tree, light the star and string lights, open presents for a holiday fortune, and share your creation via a URL. Features falling snow that piles up, synthesized bell sounds, and a mobile-first one-screen layout.",

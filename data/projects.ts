@@ -48,6 +48,25 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "christmas-tree",
+    title: "My Christmas Tree",
+    description: "A playful, interactive Christmas web app where you decorate a tree, light the star and string lights, open presents for a holiday fortune, and share your creation via a URL. Features falling snow that piles up, synthesized bell sounds, and a mobile-first one-screen layout.",
+    longDescription: "My Christmas Tree is a dependency-free static web app built with plain HTML, CSS, and JavaScript. The tree is drawn in SVG with drag-and-drop ornaments, the snowfall runs on Canvas with wind that follows the pointer and snow that accumulates on the ground, and all sounds are synthesized in real time with the Web Audio API. Decorations are saved to localStorage and can be shared as a compact URL hash, so friends open exactly the same tree. The layout adapts to phones in portrait and landscape with safe-area support, larger touch targets, and haptic feedback. It is deployed on Cloudflare Workers static assets with automatic builds from GitHub.",
+    image: "/christmas-tree.png",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "SVG",
+      "Canvas API",
+      "Web Audio API",
+      "Local Storage",
+      "Cloudflare Workers"
+    ],
+    liveUrl: "https://xmas-tree.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
     id: "training-app",
     title: "Training App",
     description: "A progressive web app for tracking daily workouts and building consistency, featuring offline support, data persistence on device, and an intuitive UI.",

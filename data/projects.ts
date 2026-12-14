@@ -63,6 +63,7 @@ export const projects: Project[] = [
       "Local Storage",
       "Cloudflare Workers"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-tree",
     liveUrl: "https://xmas-tree.naokiondawork.workers.dev/",
     featured: true,
   },

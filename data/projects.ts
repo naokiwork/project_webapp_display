@@ -48,6 +48,23 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "xmas-hub",
+    title: "Christmas Toy Box (App Hub)",
+    description: "A portal that gathers all six Christmas web apps in one place: decorate a tree, send an animated card, draw Secret Santa pairs, roll a snowman, solve a daily delivery puzzle, and decorate a shared tree together. Filter by solo, group or daily play, and get a pick of the day.",
+    longDescription: "Christmas Toy Box is a lightweight static hub for the six Christmas apps. The app list lives in a single JavaScript array, so adding an app is one entry. Cards can be filtered by play style (solo, group, daily), a recommended app rotates by the Japan-time date, and a countdown switches to Christmas Eve and Christmas Day messages. On devices with a mouse, each card is wrapped in a gift ribbon that unties on hover; touch devices skip the ribbon so screenshots stay visible. Canvas snowfall respects prefers-reduced-motion, and card thumbnails are compressed JPEGs generated from each app's Open Graph image.",
+    image: "/xmas-hub.png",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Canvas API",
+      "Responsive Design",
+      "Cloudflare Workers"
+    ],
+    liveUrl: "https://xmas-hub.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
     id: "xmas-secret-santa",
     title: "Secret Santa Gift Exchange Draw",
     description: "Enter everyone's names and get a private link for each participant. Opening it plays a shaking-gift and name-roulette animation, then reveals only who you are buying for. The organizer sees who has opened their link without ever seeing the pairings.",

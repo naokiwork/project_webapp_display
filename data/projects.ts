@@ -48,6 +48,78 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "xmas-secret-santa",
+    title: "Secret Santa Gift Exchange Draw",
+    description: "Enter everyone's names and get a private link for each participant. Opening it plays a shaking-gift and name-roulette animation, then reveals only who you are buying for. The organizer sees who has opened their link without ever seeing the pairings.",
+    longDescription: "The Secret Santa draw runs on a Cloudflare Worker with Workers KV storage. Pairings are generated as a single shuffled cycle (Fisher-Yates), so nobody draws themselves and no two people simply swap. Each participant gets an unguessable token link, and the organizer gets a separate admin link with copy and LINE share buttons plus open-status tracking; admin keys are compared in constant time. HTMLRewriter personalizes the Open Graph tags so a LINE preview reads like a private invitation. Events expire automatically after 60 days. The reveal uses CSS animation, synthesized Web Audio sounds, and confetti.",
+    image: "/xmas-secret-santa.png",
+    technologies: [
+      "Cloudflare Workers",
+      "Workers KV",
+      "HTMLRewriter",
+      "JavaScript (ES Modules)",
+      "CSS Animation",
+      "Web Audio API",
+      "Open Graph"
+    ],
+    liveUrl: "https://xmas-secret-santa.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-snowman",
+    title: "Snowman Roller",
+    description: "Drag a snowball across a snowy field to pick up snow and make it grow, leaving bare ground behind. Roll a body and a head, watch the head drop on with a wobbly bounce, then dress it up with hats, scarves and faces and save it as an image.",
+    longDescription: "Snowman Roller is a Canvas game with no dependencies. The snow field is a depth grid that the ball consumes as it rolls, with an erase layer revealing the ground beneath and slowly refilling from falling snow. The ball's surface pattern rotates in 3D with Rodrigues' rotation formula so rolling looks real, and a spring-damper model drives the head drop and wobble. Rolling crunch sounds come from filtered noise in the Web Audio API. Finished snowmen are rendered to a high-resolution image for saving or sharing with the Web Share API.",
+    image: "/xmas-snowman.png",
+    technologies: [
+      "HTML5",
+      "Canvas API",
+      "JavaScript",
+      "Web Audio API",
+      "Web Share API",
+      "Pointer Events",
+      "Cloudflare Workers"
+    ],
+    liveUrl: "https://xmas-snowman.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-santa-route",
+    title: "Santa's Night Route",
+    description: "A daily one-stroke puzzle: trace a path from Santa's sleigh through every house before dawn, without revisiting a roof or crossing the trees. The sky brightens as time runs out, and results are shared as spoiler-free emoji with a daily streak.",
+    longDescription: "Santa's Night Route generates the same puzzle for everyone each day from a date-seeded PRNG (mulberry32). It builds a random self-avoiding path first, using Warnsdorff's heuristic with jitter, and turns every unvisited cell into a tree, so every board is guaranteed to be solvable. The board is SVG, with drag-to-draw input that supports backtracking, a dawn timer that blends the night sky into sunrise with CSS custom properties, a pentatonic note for each delivery, star ratings, streaks saved in localStorage, and a practice mode in three board sizes.",
+    image: "/xmas-santa-route.png",
+    technologies: [
+      "SVG",
+      "JavaScript",
+      "Procedural Generation",
+      "Seeded PRNG",
+      "CSS Custom Properties",
+      "Web Audio API",
+      "Cloudflare Workers"
+    ],
+    liveUrl: "https://xmas-santa-route.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-shared-tree",
+    title: "Shared Christmas Tree",
+    description: "Everyone viewing the page decorates the same tree in real time. Pick an ornament and color, tap the tree, and it appears on every visitor's screen instantly. Tap an ornament to see who hung it; the star glows brighter as the tree fills up.",
+    longDescription: "The Shared Christmas Tree uses a single Cloudflare Durable Object with SQLite storage as the room, and clients connect over the WebSocket Hibernation API so idle connections cost almost nothing. The server validates ornament type, color and position against the tree's shape, rate-limits each visitor, keeps only the newest 300 ornaments, tracks the all-time total, and broadcasts additions, removals, online counts and milestone celebrations. The tree, ornaments and lights are drawn in SVG, with Canvas snowfall and pitch-by-height chimes from the Web Audio API.",
+    image: "/xmas-shared-tree.png",
+    technologies: [
+      "Cloudflare Workers",
+      "Durable Objects",
+      "SQLite",
+      "WebSockets",
+      "SVG",
+      "Canvas API",
+      "Web Audio API"
+    ],
+    liveUrl: "https://xmas-shared-tree.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
     id: "xmas-card-maker",
     title: "Animated Christmas Card Maker",
     description: "Create an animated Christmas card in a few taps and send it over LINE. Recipients tap a sealed envelope, the flap opens, the card slides out, and the message types itself out to an original synthesized tune. Link previews show the recipient's name and the chosen design.",

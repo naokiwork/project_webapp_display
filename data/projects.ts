@@ -50,8 +50,8 @@ export const projects: Project[] = [
   {
     id: "xmas-hub",
     title: "Christmas Toy Box (App Hub)",
-    description: "A portal that gathers all six Christmas web apps in one place: decorate a tree, send an animated card, draw Secret Santa pairs, roll a snowman, solve a daily delivery puzzle, and decorate a shared tree together. Filter by solo, group or daily play, and get a pick of the day.",
-    longDescription: "Christmas Toy Box is a lightweight static hub for the six Christmas apps. The app list lives in a single JavaScript array, so adding an app is one entry. Cards can be filtered by play style (solo, group, daily), a recommended app rotates by the Japan-time date, and a countdown switches to Christmas Eve and Christmas Day messages. On devices with a mouse, each card is wrapped in a gift ribbon that unties on hover; touch devices skip the ribbon so screenshots stay visible. Canvas snowfall respects prefers-reduced-motion, and card thumbnails are compressed JPEGs generated from each app's Open Graph image.",
+    description: "A portal that gathers all ten Christmas web apps in one place: decorate a tree, send an animated card, draw Secret Santa pairs, roll a snowman, solve a daily delivery puzzle, decorate a shared tree together, open an advent calendar, drop presents down chimneys, play handbells, and cut paper snowflakes. Filter by solo, group or daily play, and get a pick of the day.",
+    longDescription: "Christmas Toy Box is a lightweight static hub for the ten Christmas apps. The app list lives in a single JavaScript array, so adding an app is one entry. Cards can be filtered by play style (solo, group, daily), a recommended app rotates by the Japan-time date, and a countdown switches to Christmas Eve and Christmas Day messages. On devices with a mouse, each card is wrapped in a gift ribbon that unties on hover; touch devices skip the ribbon so screenshots stay visible. Canvas snowfall respects prefers-reduced-motion, and card thumbnails are compressed JPEGs generated from each app's Open Graph image.",
     image: "/xmas-hub.png",
     technologies: [
       "HTML5",
@@ -62,6 +62,80 @@ export const projects: Project[] = [
       "Cloudflare Workers"
     ],
     liveUrl: "https://xmas-hub.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-advent",
+    title: "Christmas Advent Calendar",
+    description: "Open one door a day from December 1 to 25. Each door holds a Christmas fact and a small mission for the day, and door 25 is a big double-size door. Opened doors are remembered on your device.",
+    longDescription: "The advent calendar unlocks doors by the Japan-time date: during December only doors up to today can be opened, and tapping a locked door shakes it and shows how many days are left; outside December every door is open. The doors sit in a house-shaped CSS grid with dense packing so the big door 25 fits without gaps, and they swing open with a 3D rotateY transition. Opened days are saved in localStorage with a progress bar. A modal shows the day's emoji, fact and mission with a Web Audio chime and emoji confetti, and facts can be shared with the Web Share API or copied to the clipboard.",
+    image: "/xmas-advent.png",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "CSS 3D Transforms",
+      "Web Audio API",
+      "localStorage",
+      "Cloudflare Workers"
+    ],
+    githubUrl: "https://github.com/naokiwork/xmas-advent",
+    liveUrl: "https://xmas-advent.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-present-drop",
+    title: "Present Drop",
+    description: "Santa's sleigh flies over a snowy town. Tap at the right moment to drop a present into each chimney. A dead-center landing is a Perfect, and landing several in a row builds a combo. You have 20 presents per round.",
+    longDescription: "Present Drop is a Canvas timing game. Houses are generated procedurally with chimneys on either side of the roof, and the town scrolls faster as you use up presents. Each present falls under gravity and is checked against the chimney mouth by tracking its previous position, so it cannot pass through at high speed; it can bounce off the rim, land on a roof or land in the snow. Delivered houses light their windows and puff smoke. Scores multiply with the combo, the best score is saved in localStorage, and results can be shared. All sounds are synthesized with the Web Audio API.",
+    image: "/xmas-present-drop.png",
+    technologies: [
+      "HTML5 Canvas",
+      "JavaScript",
+      "Web Audio API",
+      "localStorage",
+      "Responsive Design",
+      "Cloudflare Workers"
+    ],
+    githubUrl: "https://github.com/naokiwork/xmas-present-drop",
+    liveUrl: "https://xmas-present-drop.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-handbell",
+    title: "Christmas Handbell Ensemble",
+    description: "Tap nine colorful handbells to make music. Pick a carol and the next bell to ring lights up, so anyone can play Jingle Bells, Joy to the World or Silent Night. There is a demo mode that plays the song for you, and the bells also respond to the A–L keys.",
+    longDescription: "Handbell Ensemble synthesizes every bell in real time with the Web Audio API, using slightly inharmonic partials with separate decay times and a compressor so chords stay clean. Bells are inline SVG that swing on tap and send out sparkles. Practice mode walks through each public-domain carol note by note: the target bell glows with a pulsing halo, wrong bells shake without advancing, and a scrolling strip shows past and upcoming notes. Finishing a song shows the time and number of mistakes. Demo mode plays the melody at the song's tempo, and the layout wraps the bells five and four on phones.",
+    image: "/xmas-handbell.png",
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "SVG",
+      "Web Audio API",
+      "Responsive Design",
+      "Cloudflare Workers"
+    ],
+    githubUrl: "https://github.com/naokiwork/xmas-handbell",
+    liveUrl: "https://xmas-handbell.naokiondawork.workers.dev/",
+    featured: true,
+  },
+  {
+    id: "xmas-snowflake",
+    title: "Paper Snowflake Maker",
+    description: "Cut a folded wedge of paper with your finger, and the unfolded snowflake updates instantly. Use scissors to cut out shapes, punch round holes, undo, or let it make random cuts. Pick a background color and save your one-of-a-kind snowflake as a PNG.",
+    longDescription: "The snowflake maker stores cuts in wedge coordinates and renders them with destination-out compositing onto a single 30-degree paper wedge. The finished snowflake is that wedge drawn twelve times, rotated six ways and mirrored, so every cut is reflected exactly as a real folded paper snowflake would be. Freehand loops become polygon cuts and taps become round holes; cuts across the fold lines join up when unfolded. A slowly spinning live preview sits beside the paper, and the result is rendered at 900x900 for PNG download or Web Share with an image file. Snipping and sparkle sounds are synthesized with the Web Audio API.",
+    image: "/xmas-snowflake.png",
+    technologies: [
+      "HTML5 Canvas",
+      "JavaScript",
+      "Web Audio API",
+      "Web Share API",
+      "Responsive Design",
+      "Cloudflare Workers"
+    ],
+    githubUrl: "https://github.com/naokiwork/xmas-snowflake",
+    liveUrl: "https://xmas-snowflake.naokiondawork.workers.dev/",
     featured: true,
   },
   {

@@ -51,7 +51,7 @@ export const projects: Project[] = [
     id: "xmas-hub",
     title: "Christmas Toy Box (App Hub)",
     description: "A portal that gathers all ten Christmas web apps in one place: decorate a tree, send an animated card, draw Secret Santa pairs, roll a snowman, solve a daily delivery puzzle, decorate a shared tree together, open an advent calendar, drop presents down chimneys, play handbells, and cut paper snowflakes. Filter by solo, group or daily play, and get a pick of the day.",
-    longDescription: "Christmas Toy Box is a lightweight static hub for the ten Christmas apps. The app list lives in a single JavaScript array, so adding an app is one entry. Cards can be filtered by play style (solo, group, daily), a recommended app rotates by the Japan-time date, and a countdown switches to Christmas Eve and Christmas Day messages. On devices with a mouse, each card is wrapped in a gift ribbon that unties on hover; touch devices skip the ribbon so screenshots stay visible. Canvas snowfall respects prefers-reduced-motion, and card thumbnails are compressed JPEGs generated from each app's Open Graph image.",
+    longDescription: "Christmas Toy Box is a lightweight static hub for the ten Christmas apps. The app list lives in a single JavaScript array, so adding an app is one entry. Cards can be filtered by play style (solo, group, daily), a recommended app rotates by the Japan-time date, and a countdown switches to Christmas Eve and Christmas Day messages. On devices with a mouse, each card is wrapped in a gift ribbon that unties on hover; touch devices skip the ribbon so screenshots stay visible. Canvas snowfall respects prefers-reduced-motion, and card thumbnails are compressed JPEGs generated from each app's Open Graph image. Across all ten apps, every page links back to the hub, can be added to the home screen with its own icon and web app manifest, shares with absolute Open Graph and Twitter Card tags so LINE and X show previews, and tones down animation for reduced-motion users. A small shell script (tools/check.sh) checks all eleven live sites at once.",
     image: "/xmas-hub.png",
     technologies: [
       "HTML5",
@@ -59,6 +59,8 @@ export const projects: Project[] = [
       "JavaScript",
       "Canvas API",
       "Responsive Design",
+      "Web App Manifest",
+      "Open Graph",
       "Cloudflare Workers"
     ],
     githubUrl: "https://github.com/naokiwork/xmas-hub",

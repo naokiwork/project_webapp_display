@@ -61,6 +61,7 @@ export const projects: Project[] = [
       "Responsive Design",
       "Cloudflare Workers"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-hub",
     liveUrl: "https://xmas-hub.naokiondawork.workers.dev/",
     featured: true,
   },
@@ -153,6 +154,7 @@ export const projects: Project[] = [
       "Web Audio API",
       "Open Graph"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-secret-santa",
     liveUrl: "https://xmas-secret-santa.naokiondawork.workers.dev/",
     featured: true,
   },
@@ -171,6 +173,7 @@ export const projects: Project[] = [
       "Pointer Events",
       "Cloudflare Workers"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-snowman",
     liveUrl: "https://xmas-snowman.naokiondawork.workers.dev/",
     featured: true,
   },
@@ -189,6 +192,7 @@ export const projects: Project[] = [
       "Web Audio API",
       "Cloudflare Workers"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-santa-route",
     liveUrl: "https://xmas-santa-route.naokiondawork.workers.dev/",
     featured: true,
   },
@@ -207,6 +211,7 @@ export const projects: Project[] = [
       "Canvas API",
       "Web Audio API"
     ],
+    githubUrl: "https://github.com/naokiwork/xmas-shared-tree",
     liveUrl: "https://xmas-shared-tree.naokiondawork.workers.dev/",
     featured: true,
   },
